@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .todo-item-done .text {
+    @apply line-through opacity-60;
+  }
+}
