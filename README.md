@@ -40,3 +40,7 @@ npm run preview
 - **React 18** – UI framework
 - **Tailwind CSS** – Utility-first CSS framework
 - **Local Storage** – Persistent task storage
+
+## License
+
+This project is licensed under the MIT License — see the `LICENSE` file for details.
