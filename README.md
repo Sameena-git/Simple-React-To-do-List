@@ -1,5 +1,7 @@
 # Simple React To-do List
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 This repository contains a small Vite + React to-do list starter app with **Tailwind CSS** for styling.
 
 ## Features

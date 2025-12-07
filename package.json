@@ -3,6 +3,11 @@
   "version": "0.1.0",
   "license": "MIT",
   "private": true,
+  "author": "Sameena Madhan",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sameena-git/Simple-React-To-do-List.git"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",
